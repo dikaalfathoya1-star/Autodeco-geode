@@ -1,0 +1,13 @@
+Android 64-bit build checklist (GD 2.2081)
+
+1. Install Android NDK and set ANDROID_NDK_ROOT.
+2. Install Geode CLI and Geode SDK binaries:
+   geode sdk install-binaries -p android64
+3. From the AutoDeco-Geode project directory:
+   geode build -p android64
+4. Find AutoDeco's .geode package under build-android64/.
+5. Copy it to:
+   /storage/emulated/0/Android/media/com.geode.launcher/game/geode/mods/
+6. Launch Geometry Dash using Geode Launcher.
+
+This project targets Geode 5.11.2 / Geometry Dash 2.2081. Use Android64 only on arm64-v8a devices. The archive has not been compiled or device-tested in this environment.

@@ -1,0 +1,42 @@
+{
+  "geode": "5.11.2",
+  "gd": { "android": "2.2081" },
+  "id": "autodeco.editor",
+  "name": "Auto Deco",
+  "version": "v1.1.0",
+  "developer": "AutoDeco Project",
+  "description": "Automatically arranges user-selected decoration objects into themed level decorations.",
+  "repository": "https://github.com/geode-sdk/geode",
+  "tags": ["editor", "utility", "decoration"],
+  "settings": {
+    "preset": {
+      "name": "Decoration preset",
+      "description": "Choose the automatic decoration layout pattern.",
+      "type": "string",
+      "default": "glow",
+      "one-of": ["glow", "modern", "fire", "space", "nature", "tech", "rainbow", "dark", "minimal", "random"]
+    },
+    "density": {
+      "name": "Density",
+      "description": "How many decoration rows/details are generated.",
+      "type": "int",
+      "default": 2,
+      "min": 1,
+      "max": 5
+    },
+    "spacing": {
+      "name": "Spacing",
+      "description": "Horizontal distance between decoration groups.",
+      "type": "int",
+      "default": 120,
+      "min": 40,
+      "max": 400
+    },
+    "object-ids": {
+      "name": "Decoration object IDs",
+      "description": "Comma-separated IDs of decoration objects you have verified in the editor. Never enter gameplay blocks or hazards.",
+      "type": "string",
+      "default": ""
+    }
+  }
+}
